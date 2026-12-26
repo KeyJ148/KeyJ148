@@ -15,5 +15,7 @@ I am a Java Developer with 4 years of experience in Java, Spring, PostgreSQL, an
 
 ---
 
-<img src="./profile/streak.svg" alt="GitHub streak"/>
-<img src="./profile/stats.svg" alt="GitHub stats" align="top"/> <img src="./profile/top-langs.svg" alt="Top languages" align="top"/>
+<p>
+  <img src="./profile/streak.svg" alt="GitHub streak"/><br/>
+  <img src="./profile/stats.svg" alt="GitHub stats" align="top"/> <img src="./profile/top-langs.svg" alt="Top languages" align="top"/>
+</p>
